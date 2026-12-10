@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trainome: Trainer App — Muhammad Shayan</title>
+  <meta name="description" content="Trainome is a mobile app for independent fitness trainers in Pakistan: clients, sessions, workout plans and monthly fees in one place. Built with Expo, Go and Supabase.">
+  <meta property="og:title" content="Trainome: Trainer App — Muhammad Shayan">
+  <meta property="og:description" content="A mobile app that runs a personal trainer's business: clients, sessions, plans and fees.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mshayan.me/work/trainome.html">
+  <link rel="canonical" href="https://mshayan.me/work/trainome.html">
+  <meta property="og:image" content="https://mshayan.me/assets/projects/trainome-poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=9">
+
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-loading');
+  </script>
+</head>
+<body>
+
+  <nav class="navbar" id="nav" aria-label="Main">
+    <button class="nav-button is-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-icon" aria-hidden="true">
+        <span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span>
+      </span>
+      <span>Menu</span>
+    </button>
+  </nav>
+
+  <div class="menu" id="menu" inert>
+    <ul class="menu-links" role="list">
+      <li><a href="../index.html" class="menu-link" data-link-stagger>Home</a></li>
+      <li><a href="../index.html#work" class="menu-link" data-link-stagger>Work</a></li>
+      <li><a href="../index.html#contact" class="menu-link" data-link-stagger>Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="page-wrapper">
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="case-hero padding-global" id="hero">
+      <header class="topbar" data-reveal-group>
+        <a href="../index.html" class="label topbar__name">Muhammad Shayan</a>
+        <nav class="topbar__links" aria-label="Sections">
+          <a href="../index.html#work" class="label" data-link-stagger>All work</a>
+          <a href="../index.html#contact" class="label" data-link-stagger>Contact</a>
+        </nav>
+      </header>
+
+      <div class="hero-bottom">
+        <div class="case-hero__meta" data-reveal-group>
+          <p class="label">Case study</p>
+          <p class="label">Mobile app / 2026</p>
+        </div>
+        <div class="line"></div>
+        <h1 class="case-title display" aria-label="Trainome, an app for personal trainers">
+          <span class="hero-name__line" aria-hidden="true"><span class="hero-name__inner">Trainome</span></span>
+          <span class="hero-name__line text-accent" aria-hidden="true"><span class="hero-name__inner">Trainer app</span></span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- ============ DEMO VIDEO ============ -->
+    <section class="case-media padding-global" data-reveal-group>
+      <video controls playsinline preload="metadata" poster="../assets/projects/trainome-poster.jpg">
+        <source src="../assets/projects/trainome-demo.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <!-- ============ INTRO + FACTS ============ -->
+    <section class="case-intro padding-global">
+      <h2 class="about__statement display" data-gradient-wave-text>Trainome replaces a personal trainer's WhatsApp chats, notebooks and memory with one app for clients, sessions, plans and fees.</h2>
+      <div class="line"></div>
+      <div class="about__body">
+        <p class="label about__label" data-reveal-group>Overview</p>
+        <div class="about__right">
+          <dl class="spec" data-reveal-group>
+            <div class="spec__row"><dt class="label">Type</dt><dd class="label">Mobile app and API, full-stack</dd></div>
+            <div class="spec__row"><dt class="label">Year</dt><dd class="label">2026</dd></div>
+            <div class="spec__row"><dt class="label">For</dt><dd class="label">Independent fitness trainers in Pakistan, and their clients</dd></div>
+            <div class="spec__row"><dt class="label">Mobile</dt><dd class="label">Expo / React Native / TypeScript</dd></div>
+            <div class="spec__row"><dt class="label">Backend</dt><dd class="label">Go / chi / pgx / Supabase Postgres, Auth, Storage</dd></div>
+            <div class="spec__row"><dt class="label">Code</dt><dd class="label">Private repository</dd></div>
+            <!-- EDIT: add the live link once it's up:
+            <div class="spec__row"><dt class="label">Live</dt><dd class="label"><a href="https://..." target="_blank" rel="noopener">Try it</a></dd></div> -->
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="case-stats padding-global" data-reveal-group>
+      <div class="case-stat"><p class="case-stat__num display">16</p><p class="label">Product modules, trainer and client</p></div>
+      <div class="case-stat"><p class="case-stat__num display">30</p><p class="label">Postgres tables, row-level security on all</p></div>
+      <div class="case-stat"><p class="case-stat__num display">200</p><p class="label">Test files across API and app</p></div>
+      <div class="case-stat"><p class="case-stat__num display">876</p><p class="label">Exercises in the plan library</p></div>
+    </section>
+
+    <!-- ============ THE IDEA ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">01</p><p class="label">The idea</p></div>
+      <div class="line"></div>
+      <div class="about__body">
+        <span class="about__label" aria-hidden="true"></span>
+        <p class="case-copy" data-reveal-group>Most trainers in Pakistan run their business from WhatsApp and memory: who trained today, who still owes this month's fee, which plan a client is on. Trainome gives them one place for all of it. Every screen says what to do next, and each action takes one tap. Clients get the same app with a different role: they find trainers, see their plan and fees, log workouts and report payments.</p>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">02</p><p class="label">How it works</p></div>
+      <div class="pipeline" data-reveal-group data-stagger="60">
+        <div class="pipeline__step"><span class="label">Expo app</span><span class="label">iOS and Android</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Supabase Auth</span><span class="label">Signed JWT</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Go API</span><span class="label">chi / pgx</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Postgres</span><span class="label">Row-level security</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">+</span>
+        <div class="pipeline__step"><span class="label text-accent">WhatsApp</span><span class="label">Prefilled messages</span></div>
+      </div>
+      <div class="about__body">
+        <span class="about__label" aria-hidden="true"></span>
+        <p class="case-copy" data-reveal-group>The app signs in directly with Supabase and sends its token to a Go API, which checks it and does all the business logic. Reminders, receipts and invites open WhatsApp with the message already written, so the conversation stays where trainers already talk. Payments happen in cash, JazzCash or by bank transfer, and are recorded in the app.</p>
+      </div>
+    </section>
+
+    <!-- ============ ENGINEERING ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">03</p><p class="label">Hard parts</p></div>
+      <ol class="case-rows" role="list">
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">A</p>
+          <h3 class="case-row__title display">Fees that add up</h3>
+          <p class="case-row__body">Monthly fee periods are created when needed, on Pakistan calendar dates, with bulk SQL instead of one query per client. A payment locks its period before checking what is left, and database triggers block overpayment even from direct SQL. Tests fire payments at the same time to prove it holds.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">B</p>
+          <h3 class="case-row__title display">Privacy in the database</h3>
+          <p class="case-row__body">The API runs each trainer's queries as that signed-in user, so Postgres row-level security decides what they can see, not just the API code. Clients get read-only views that leave out private notes, payment internals and other clients.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">C</p>
+          <h3 class="case-row__title display">Two roles, one app</h3>
+          <p class="case-row__body">Clients join a trainer with an invite code or a request from the marketplace. Codes expire after 14 days, and failed attempts are rate-limited in the database so the limit survives restarts. A client sees only what their trainer manages for them, and loses access when disconnected.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">D</p>
+          <h3 class="case-row__title display">A safe marketplace</h3>
+          <p class="case-row__body">Public profiles go through a content filter, and users can report and block each other, with suspension handled server-side. Payment screenshots sit in a private bucket that the trainer opens through a ten-minute signed link. Push reminders are logged so each is sent once, even with several API servers.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ NEXT ============ -->
+    <section class="case-next padding-global">
+      <div class="line"></div>
+      <p class="label" data-reveal-group>Next</p>
+      <a href="../index.html#work" class="case-next__link display">All work</a>
+      <div class="case-next__foot label">
+        <span>© <span data-year>2026</span> Muhammad Shayan</span>
+        <a href="../index.html#contact" data-link-stagger>Get in touch</a>
+      </div>
+    </section>
+
+  </main>
+  </div>
+
+  <div class="cursor" aria-hidden="true">
+    <canvas class="cursor__canvas" data-cursor-canvas></canvas>
+    <div class="cursor__dot" data-cursor-dot></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script type="module" src="../js/main.js?v=9"></script>
+</body>
+</html>
