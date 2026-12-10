@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Shayan — AI Engineer</title>
+  <meta name="description" content="Muhammad Shayan — AI engineer building real-time voice agents, applied ML and full-stack web apps. Based in Lahore, Pakistan.">
+  <meta property="og:title" content="Muhammad Shayan — AI Engineer">
+  <meta property="og:description" content="Real-time voice agents, applied ML and full-stack web apps.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mshayan.me/">
+  <link rel="canonical" href="https://mshayan.me/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=6">
+
+  <!-- Hide animated blocks until JS sets their start state (no flash). Removed for reduced motion / no JS. -->
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-loading');
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Shayan",
+    "url": "https://mshayan.me/",
+    "jobTitle": "AI Engineer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "FAST-NUCES" },
+    "sameAs": [
+      "https://www.linkedin.com/in/muhammad-shayan-12bb482b0/",
+      "https://github.com/shayanizer8"
+    ]
+  }
+  </script>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAV (rises from bottom of screen to top as you scroll) ============ -->
+  <nav class="navbar" id="nav" aria-label="Main">
+    <button class="nav-button is-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-icon" aria-hidden="true">
+        <span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span>
+      </span>
+      <span>Menu</span>
+    </button>
+  </nav>
+
+  <div class="menu" id="menu" inert>
+    <ul class="menu-links" role="list">
+      <li><a href="#about" class="menu-link" data-link-stagger>About</a></li>
+      <li><a href="#services" class="menu-link" data-link-stagger>Services</a></li>
+      <li><a href="#work" class="menu-link" data-link-stagger>Work</a></li>
+      <li><a href="#contact" class="menu-link" data-link-stagger>Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="page-wrapper">
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero padding-global" id="hero">
+      <header class="topbar" data-reveal-group>
+        <a href="#hero" class="label topbar__name">Muhammad Shayan</a>
+        <nav class="topbar__links" aria-label="Sections">
+          <a href="#about" class="label" data-link-stagger>About</a>
+          <a href="#services" class="label" data-link-stagger>Services</a>
+          <a href="#work" class="label" data-link-stagger>Work</a>
+          <a href="#contact" class="label" data-link-stagger>Contact</a>
+        </nav>
+      </header>
+
+      <div class="hero-bottom">
+        <div class="line"></div>
+        <h1 class="hero-name display" aria-label="Muhammad Shayan, AI &amp; Software Engineer">
+          <span class="hero-name__line hero-name__first" aria-hidden="true"><span class="hero-name__inner">AI &amp; Software</span></span>
+          <span class="hero-name__line hero-name__last text-accent" aria-hidden="true"><span class="hero-name__inner">Engineer</span></span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about padding-global" id="about">
+      <h2 class="about__statement display" data-gradient-wave-text>I build AI products end to end, from the model to the interface people use.</h2>
+      <div class="line"></div>
+      <div class="about__body">
+        <p class="label about__label" data-reveal-group>Info</p>
+        <div class="about__right">
+          <dl class="spec" data-reveal-group>
+            <div class="spec__row"><dt class="label">Focus</dt><dd class="label">AI systems &amp; full-stack apps</dd></div>
+            <div class="spec__row"><dt class="label">Experience</dt><dd class="label">AI Engineer Intern, Senarios</dd></div>
+            <div class="spec__row"><dt class="label">Core stack</dt><dd class="label">Python</dd></div>
+            <div class="spec__row"><dt class="label">Based in</dt><dd class="label">Lahore, PK — <span data-clock data-timezone="Asia/Karachi" data-clock-label="PKT">PKT --:--</span></dd></div>
+            <!-- EDIT: availability -->
+            <div class="spec__row"><dt class="label">Availability</dt><dd class="label"><span class="status-dot" aria-hidden="true"></span>Open to work</dd></div>
+          </dl>
+          <div data-reveal-group>
+            <a href="#work" class="btn" data-btn>
+              <span class="btn__bg"></span>
+              <span class="btn__label">View work</span>
+              <span class="btn__dot" aria-hidden="true"></span>
+              <span class="btn__fill" aria-hidden="true"><span class="btn__label">View work</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services padding-global" id="services">
+      <p class="label" data-reveal-group>Focus areas</p>
+      <ol class="services__list" role="list">
+        <li class="service" data-reveal-group>
+          <p class="label service__num">01</p>
+          <h3 class="service__title display">Voice agents</h3>
+          <p class="label service__tags">LiveKit / STT / LLM / TTS</p>
+        </li>
+        <li class="service" data-reveal-group>
+          <p class="label service__num">02</p>
+          <h3 class="service__title display">Applied ML</h3>
+          <p class="label service__tags">PyTorch / LoRA / RAG / LangGraph</p>
+        </li>
+        <li class="service" data-reveal-group>
+          <p class="label service__num">03</p>
+          <h3 class="service__title display">Full-stack</h3>
+          <p class="label service__tags">React / FastAPI / Postgres</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ WORK INTRO ============ -->
+    <section class="work-intro padding-global" id="work">
+      <p class="label" data-reveal-group>What you're here for (probably)</p>
+      <h2 class="work-heading display" data-stagger-char aria-label="Work">Work</h2>
+    </section>
+
+    <!-- ============ WORK: WebGL glass-lens carousel ============
+         EDIT: one <li> per project. Use data-color for the placeholder; add an <img> (or <video muted loop playsinline>) for real media.
+         Real images need the site served over http(s) (any static host, or `python -m http.server`), not opened as a file. -->
+    <section class="work" id="projects" data-carousel data-speed="-0.15">
+      <canvas class="work__canvas" data-carousel-canvas aria-hidden="true"></canvas>
+      <ul class="work__list" data-carousel-list role="list">
+        <li class="work__item" data-carousel-item data-color="#3355FF">
+          <a href="work/eava.html" class="work__link">
+            <img src="assets/projects/eava-card.jpg" alt="EAVA call screen: the caller sounds distressed and the agent escalates" crossorigin="anonymous" loading="lazy">
+            <div class="work__content" data-carousel-content><h3 class="work__title">EAVA</h3><p class="work__meta">Emotion-aware voice agent</p></div>
+          </a>
+        </li>
+        <li class="work__item" data-carousel-item data-color="#E8A33D">
+          <a href="work/ember.html" class="work__link">
+            <img src="assets/projects/ember-poster.jpg" alt="Ember voice ordering agent: live cart beside the voice interface" crossorigin="anonymous" loading="lazy">
+            <div class="work__content" data-carousel-content><h3 class="work__title">Ember</h3><p class="work__meta">Voice agent / LiveKit</p></div>
+          </a>
+        </li>
+      </ul>
+      <div class="work__caption" data-carousel-caption aria-hidden="true"></div>
+      <div class="work__counter label" data-carousel-counter aria-hidden="true">01/02</div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <section class="footer padding-global" id="contact">
+      <div class="footer__card">
+        <div class="footer__glow" aria-hidden="true"></div>
+        <canvas class="footer__3d" data-sparkle-3d aria-hidden="true"></canvas>
+
+        <div class="footer__top" data-reveal-group>
+          <p class="label">Muhammad Shayan</p>
+          <p class="label">Portfolio 2026</p>
+        </div>
+
+        <div class="footer__middle">
+          <div class="footer__col" data-reveal-group>
+            <div><p class="label">Email</p><a class="label footer__link" href="mailto:shayanmuhammad7@gmail.com" data-link-stagger>Send me an email</a></div>
+            <div><p class="label">Based in</p><p class="label">Lahore, Pakistan</p></div>
+          </div>
+          <div class="footer__col is-right" data-reveal-group>
+            <div><p class="label">LinkedIn</p><a class="label footer__link" href="https://www.linkedin.com/in/muhammad-shayan-12bb482b0/" target="_blank" rel="noopener" data-link-stagger>Muhammad Shayan</a></div>
+            <div><p class="label">GitHub</p><a class="label footer__link" href="https://github.com/shayanizer8" target="_blank" rel="noopener" data-link-stagger>@shayanizer8</a></div>
+          </div>
+        </div>
+
+        <div class="line"></div>
+
+        <p class="footer__name display" data-fit-text aria-hidden="true">Muhammad <span class="text-accent">Shayan</span></p>
+      </div>
+      <p class="footer__legal label">© <span data-year>2026</span> Muhammad Shayan</p>
+    </section>
+
+  </main>
+  </div>
+
+  <!-- Cursor (desktop only) -->
+  <div class="cursor" aria-hidden="true">
+    <canvas class="cursor__canvas" data-cursor-canvas></canvas>
+    <div class="cursor__dot" data-cursor-dot></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script type="module" src="js/main.js?v=7"></script>
+</body>
+</html>

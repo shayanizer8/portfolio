@@ -1,0 +1,10 @@
+# Publish only the site. Everything else stays local.
+/*
+!/index.html
+!/css/
+!/js/
+!/assets/
+!/work/
+!/CNAME
+!/.nojekyll
+!/.gitignore

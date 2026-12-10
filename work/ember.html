@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember: Voice Ordering Agent — Muhammad Shayan</title>
+  <meta name="description" content="Ember is a real-time voice ordering agent for a restaurant. Customers order by talking, and the cart on screen updates as they speak. Built with LiveKit, Deepgram, Mistral and Cartesia.">
+  <meta property="og:title" content="Ember: Voice Ordering Agent — Muhammad Shayan">
+  <meta property="og:description" content="A real-time voice ordering agent with a live cart that updates as you speak.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mshayan.me/work/ember.html">
+  <link rel="canonical" href="https://mshayan.me/work/ember.html">
+  <meta property="og:image" content="https://mshayan.me/assets/projects/ember-poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=6">
+
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-loading');
+  </script>
+</head>
+<body>
+
+  <nav class="navbar" id="nav" aria-label="Main">
+    <button class="nav-button is-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-icon" aria-hidden="true">
+        <span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span>
+      </span>
+      <span>Menu</span>
+    </button>
+  </nav>
+
+  <div class="menu" id="menu" inert>
+    <ul class="menu-links" role="list">
+      <li><a href="../index.html" class="menu-link" data-link-stagger>Home</a></li>
+      <li><a href="../index.html#work" class="menu-link" data-link-stagger>Work</a></li>
+      <li><a href="../index.html#contact" class="menu-link" data-link-stagger>Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="page-wrapper">
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="case-hero padding-global" id="hero">
+      <header class="topbar" data-reveal-group>
+        <a href="../index.html" class="label topbar__name">Muhammad Shayan</a>
+        <nav class="topbar__links" aria-label="Sections">
+          <a href="../index.html#work" class="label" data-link-stagger>All work</a>
+          <a href="../index.html#contact" class="label" data-link-stagger>Contact</a>
+        </nav>
+      </header>
+
+      <div class="hero-bottom">
+        <div class="case-hero__meta" data-reveal-group>
+          <p class="label">Case study</p>
+          <p class="label">Voice agent / 2026</p>
+        </div>
+        <div class="line"></div>
+        <h1 class="case-title display" aria-label="Ember, voice ordering agent">
+          <span class="hero-name__line" aria-hidden="true"><span class="hero-name__inner">Ember</span></span>
+          <span class="hero-name__line text-accent" aria-hidden="true"><span class="hero-name__inner">Voice ordering</span></span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- ============ DEMO VIDEO ============ -->
+    <section class="case-media padding-global" data-reveal-group>
+      <video controls playsinline preload="metadata" poster="../assets/projects/ember-poster.jpg">
+        <source src="../assets/projects/ember-demo.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <!-- ============ INTRO + FACTS ============ -->
+    <section class="case-intro padding-global">
+      <h2 class="about__statement display" data-gradient-wave-text>Customers talk to Ember to order food, and the cart on screen updates as they speak.</h2>
+      <div class="line"></div>
+      <div class="about__body">
+        <p class="label about__label" data-reveal-group>Overview</p>
+        <div class="about__right">
+          <dl class="spec" data-reveal-group>
+            <div class="spec__row"><dt class="label">Type</dt><dd class="label">Real-time voice agent, full-stack</dd></div>
+            <div class="spec__row"><dt class="label">Year</dt><dd class="label">2026</dd></div>
+            <div class="spec__row"><dt class="label">Voice</dt><dd class="label">LiveKit Agents / Deepgram / Mistral / Cartesia</dd></div>
+            <div class="spec__row"><dt class="label">App</dt><dd class="label">React / TypeScript / Python / aiohttp</dd></div>
+            <div class="spec__row"><dt class="label">Code</dt><dd class="label"><a href="https://github.com/shayanizer8/livekit-ordering-agent" target="_blank" rel="noopener">GitHub</a></dd></div>
+            <!-- EDIT: add the live link once it's up:
+            <div class="spec__row"><dt class="label">Live</dt><dd class="label"><a href="https://..." target="_blank" rel="noopener">Try it</a></dd></div> -->
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="case-stats padding-global" data-reveal-group>
+      <div class="case-stat"><p class="case-stat__num display">13</p><p class="label">Agent tools for menu and cart</p></div>
+      <div class="case-stat"><p class="case-stat__num display">&lt;50ms</p><p class="label">Cart sync to the screen</p></div>
+      <div class="case-stat"><p class="case-stat__num display">7K</p><p class="label">Token budget per conversation</p></div>
+      <div class="case-stat"><p class="case-stat__num display">1:1</p><p class="label">One isolated cart per session</p></div>
+    </section>
+
+    <!-- ============ THE IDEA ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">01</p><p class="label">The idea</p></div>
+      <div class="line"></div>
+      <div class="about__body">
+        <span class="about__label" aria-hidden="true"></span>
+        <p class="case-copy" data-reveal-group>Most voice ordering is a phone call with no way to check what was heard. Ember puts a live cart next to the conversation, so every item, change and price appears on screen the moment the customer says it.</p>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">02</p><p class="label">How it works</p></div>
+      <div class="pipeline" data-reveal-group data-stagger="60">
+        <div class="pipeline__step"><span class="label">Voice</span><span class="label">Browser mic / WebRTC</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Deepgram</span><span class="label">Speech to text</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Mistral</span><span class="label">Intent + tool calls</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Cart tools</span><span class="label">Python, per room</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Cartesia</span><span class="label">Text to speech</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">+</span>
+        <div class="pipeline__step"><span class="label text-accent">Live cart</span><span class="label">Data channel to React</span></div>
+      </div>
+      <div class="about__body">
+        <span class="about__label" aria-hidden="true"></span>
+        <p class="case-copy" data-reveal-group>A token server signs each session and asks LiveKit to send an agent into the room. The agent listens, reasons and speaks. Every time it changes the cart, it pushes the new cart to the browser over a WebRTC data channel, with no polling.</p>
+      </div>
+    </section>
+
+    <!-- ============ ENGINEERING ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">03</p><p class="label">Hard parts</p></div>
+      <ol class="case-rows" role="list">
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">A</p>
+          <h3 class="case-row__title display">Long orders, small memory</h3>
+          <p class="case-row__body">Conversation history is trimmed to the last 20 messages once it passes 7,000 tokens, which keeps replies fast and cheap. Because the model can then forget earlier items, it must read the real cart through a tool before it answers any question about the order.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">B</p>
+          <h3 class="case-row__title display">Many customers at once</h3>
+          <p class="case-row__body">Each browser session gets its own room, and the cart is scoped to that room with Python context variables. Two people ordering at the same time never see each other's items.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">C</p>
+          <h3 class="case-row__title display">Knowing when to talk</h3>
+          <p class="case-row__body">Silero voice detection plus tuned end-of-turn timing (0.6 to 3 s of silence) stops Ember from cutting people off mid-sentence. The customer can still interrupt it, while short noises under half a second are ignored.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">D</p>
+          <h3 class="case-row__title display">Sounding like a person</h3>
+          <p class="case-row__body">The prompt bans lists and symbols so the speech sounds natural. Ember asks a short question when an order is vague ("which burger?") and offers one upsell at the end, never repeating it once declined.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ NEXT ============ -->
+    <section class="case-next padding-global">
+      <div class="line"></div>
+      <p class="label" data-reveal-group>Next</p>
+      <a href="../index.html#work" class="case-next__link display">All work</a>
+      <div class="case-next__foot label">
+        <span>© <span data-year>2026</span> Muhammad Shayan</span>
+        <a href="https://github.com/shayanizer8/livekit-ordering-agent" target="_blank" rel="noopener" data-link-stagger>View code</a>
+      </div>
+    </section>
+
+  </main>
+  </div>
+
+  <div class="cursor" aria-hidden="true">
+    <canvas class="cursor__canvas" data-cursor-canvas></canvas>
+    <div class="cursor__dot" data-cursor-dot></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script type="module" src="../js/main.js?v=7"></script>
+</body>
+</html>

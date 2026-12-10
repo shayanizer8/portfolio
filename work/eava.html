@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EAVA: Emotion-Aware Voice Agent — Muhammad Shayan</title>
+  <meta name="description" content="EAVA is a voice agent that listens to how something is said, not only what is said, and decides whether to proceed, ask a follow-up or hand the call to a human. Final-year project.">
+  <meta property="og:title" content="EAVA: Emotion-Aware Voice Agent — Muhammad Shayan">
+  <meta property="og:description" content="A voice agent that hears tone as well as words, and decides when to escalate to a human.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mshayan.me/work/eava.html">
+  <link rel="canonical" href="https://mshayan.me/work/eava.html">
+  <meta property="og:image" content="https://mshayan.me/assets/projects/eava-poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=6">
+
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-loading');
+  </script>
+</head>
+<body>
+
+  <nav class="navbar" id="nav" aria-label="Main">
+    <button class="nav-button is-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-icon" aria-hidden="true">
+        <span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span>
+      </span>
+      <span>Menu</span>
+    </button>
+  </nav>
+
+  <div class="menu" id="menu" inert>
+    <ul class="menu-links" role="list">
+      <li><a href="../index.html" class="menu-link" data-link-stagger>Home</a></li>
+      <li><a href="../index.html#work" class="menu-link" data-link-stagger>Work</a></li>
+      <li><a href="../index.html#contact" class="menu-link" data-link-stagger>Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="page-wrapper">
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="case-hero padding-global" id="hero">
+      <header class="topbar" data-reveal-group>
+        <a href="../index.html" class="label topbar__name">Muhammad Shayan</a>
+        <nav class="topbar__links" aria-label="Sections">
+          <a href="../index.html#work" class="label" data-link-stagger>All work</a>
+          <a href="../index.html#contact" class="label" data-link-stagger>Contact</a>
+        </nav>
+      </header>
+
+      <div class="hero-bottom">
+        <div class="case-hero__meta" data-reveal-group>
+          <p class="label">Case study</p>
+          <p class="label">Final-year project / Ongoing</p>
+        </div>
+        <div class="line"></div>
+        <h1 class="case-title display" aria-label="EAVA, emotion-aware voice agent">
+          <span class="hero-name__line" aria-hidden="true"><span class="hero-name__inner">EAVA</span></span>
+          <span class="hero-name__line text-accent" aria-hidden="true"><span class="hero-name__inner">Emotion-aware</span></span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- ============ DEMO VIDEO ============ -->
+    <section class="case-media padding-global" data-reveal-group>
+      <video controls playsinline preload="metadata" poster="../assets/projects/eava-poster.jpg">
+        <source src="../assets/projects/eava-demo.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <!-- ============ INTRO + FACTS ============ -->
+    <section class="case-intro padding-global">
+      <h2 class="about__statement display" data-gradient-wave-text>A voice agent that hears how you say it, and knows when to hand the call to a human.</h2>
+      <div class="line"></div>
+      <div class="about__body">
+        <p class="label about__label" data-reveal-group>Overview</p>
+        <div class="about__right">
+          <dl class="spec" data-reveal-group>
+            <div class="spec__row"><dt class="label">Type</dt><dd class="label">Applied ML research + voice agent</dd></div>
+            <div class="spec__row"><dt class="label">Team</dt><dd class="label">Final-year project, team of 3</dd></div>
+            <div class="spec__row"><dt class="label">Status</dt><dd class="label">Ongoing: improving the model and harness</dd></div>
+            <div class="spec__row"><dt class="label">Models</dt><dd class="label">Qwen2.5-1.5B + LoRA / Whisper / wav2vec2</dd></div>
+            <div class="spec__row"><dt class="label">App</dt><dd class="label">FastAPI / React / Modal GPU</dd></div>
+            <div class="spec__row"><dt class="label">Code</dt><dd class="label"><a href="https://github.com/shayanizer8/EAVA" target="_blank" rel="noopener">GitHub</a></dd></div>
+            <!-- EDIT: add the live link once it's up:
+            <div class="spec__row"><dt class="label">Live</dt><dd class="label"><a href="https://..." target="_blank" rel="noopener">Try it</a></dd></div> -->
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="case-stats padding-global" data-reveal-group>
+      <div class="case-stat"><p class="case-stat__num display">+21<span class="text-accent">pts</span></p><p class="label">Accuracy over a words-only model</p></div>
+      <div class="case-stat"><p class="case-stat__num display">71%</p><p class="label">On real speech, vs 55% words-only</p></div>
+      <div class="case-stat"><p class="case-stat__num display">0.4s</p><p class="label">To hear, read tone and decide (GPU)</p></div>
+      <div class="case-stat"><p class="case-stat__num display">5.7K</p><p class="label">Training examples from 335 scenarios</p></div>
+    </section>
+
+    <!-- ============ THE IDEA ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">01</p><p class="label">The idea</p></div>
+      <div class="line"></div>
+      <div class="about__body">
+        <span class="about__label" aria-hidden="true"></span>
+        <p class="case-copy" data-reveal-group>Most voice agents only read the transcript. But "I'm fine" said calmly and "I'm fine" said shakily should not lead to the same next step. EAVA listens to the words and the voice together, then decides to proceed, ask a follow-up, or escalate to a person. It is tested on welfare check-in calls and suspicious bank transfers.</p>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">02</p><p class="label">How it works</p></div>
+      <div class="pipeline" data-reveal-group data-stagger="60">
+        <div class="pipeline__step"><span class="label">Caller</span><span class="label">Browser, 16 kHz audio</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Whisper</span><span class="label">What was said</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">+</span>
+        <div class="pipeline__step"><span class="label">wav2vec2</span><span class="label">How it sounded</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label text-accent">Policy</span><span class="label">Proceed / Clarify / Escalate</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Gemini</span><span class="label">Words the reply</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Kokoro</span><span class="label">Speaks it</span></div>
+      </div>
+      <div class="about__body">
+        <span class="about__label" aria-hidden="true"></span>
+        <p class="case-copy" data-reveal-group>Speech-to-text and emotion recognition run in parallel and are fused into one structured context. A small fine-tuned model makes the decision, and a separate LLM only words it, under checks: a follow-up asks exactly one question, an escalation asks none, and the agent never asks for credentials.</p>
+      </div>
+    </section>
+
+    <!-- ============ ENGINEERING ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">03</p><p class="label">Hard parts</p></div>
+      <ol class="case-rows" role="list">
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">A</p>
+          <h3 class="case-row__title display">Proving the voice matters</h3>
+          <p class="case-row__body">Two models with identical training, one seeing the emotion scores and one seeing only words. On held-out scenarios the emotion-aware model scores 77% against 56% (McNemar p &lt; 10<sup>−18</sup>), and 71% against 55% on 84 real spoken clips.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">B</p>
+          <h3 class="case-row__title display">Keeping the scores honest</h3>
+          <p class="case-row__body">Splits are made by scenario family, so the test never sees a near-copy of training data, and it is scored only once. A blind label audit relabelled 65 pairs. Results are reported as means over three seeds, and test audio is accepted on transcription and human listening, never on the emotion model's output.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">C</p>
+          <h3 class="case-row__title display">Fast enough for a phone call</h3>
+          <p class="case-row__body">Moving the models to a Modal GPU worker cut a full turn from 14.7 s to 6.0 s (median), and the decision itself to 0.4 s. Capping the reply model's thinking cut its median from 5.3 s to 1.2 s. If the GPU is unreachable, the call falls back to the laptop.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">D</p>
+          <h3 class="case-row__title display">What I'm fixing now</h3>
+          <p class="case-row__body">When someone says something alarming in a calm voice, the emotion-aware model escalates only 57% of the time, against 91% for words-only: it leans on tone. Targeted data, emotion dropout and combining both models did not close the gap, so this is where the current work is.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ NEXT ============ -->
+    <section class="case-next padding-global">
+      <div class="line"></div>
+      <p class="label" data-reveal-group>Next project</p>
+      <a href="ember.html" class="case-next__link display">Ember</a>
+      <div class="case-next__foot label">
+        <span>© <span data-year>2026</span> Muhammad Shayan</span>
+        <a href="https://github.com/shayanizer8/EAVA" target="_blank" rel="noopener" data-link-stagger>View code</a>
+      </div>
+    </section>
+
+  </main>
+  </div>
+
+  <div class="cursor" aria-hidden="true">
+    <canvas class="cursor__canvas" data-cursor-canvas></canvas>
+    <div class="cursor__dot" data-cursor-dot></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script type="module" src="../js/main.js?v=7"></script>
+</body>
+</html>
