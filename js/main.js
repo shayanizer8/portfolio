@@ -109,10 +109,21 @@ function initPageLoad() {
 function initNavRise() {
   const nav = document.querySelector('.navbar');
   if (!nav) return;
-  let h = nav.offsetHeight, frame = 0;
+  const trigger = nav.querySelector('.nav-button');
+  const small = matchMedia('(max-width: 767px)');
+  let h = nav.offsetHeight, frame = 0, lastY = scrollY;
   const update = () => {
     frame = 0;
-    nav.style.transform = `translate3d(0, ${Math.max(0, innerHeight - h - scrollY)}px, 0)`;
+    const y = scrollY;
+    const rise = Math.max(0, innerHeight - h - y);
+    nav.style.transform = `translate3d(0, ${rise}px, 0)`;
+    // phones: once docked at the top, tuck the button away while reading down, bring it back on any scroll up
+    const menuOpen = trigger?.getAttribute('aria-expanded') === 'true';
+    if (Math.abs(y - lastY) > 4) {
+      nav.classList.toggle('is-tucked', small.matches && !menuOpen && rise === 0 && y > lastY && y > innerHeight);
+      lastY = y;
+    }
+    if (menuOpen) nav.classList.remove('is-tucked');
   };
   const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
   new ResizeObserver(() => { h = nav.offsetHeight; schedule(); }).observe(nav);

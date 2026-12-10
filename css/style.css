@@ -114,6 +114,8 @@ html.is-loading [data-gradient-wave-text] { color: rgba(236, 232, 225, .18); }
   transition: color .25s var(--ease-ui);
 }
 .nav-button:hover { color: var(--accent); }
+.nav-button { transition: color .25s var(--ease-ui), transform .45s var(--ease-hover), opacity .3s ease; }
+.navbar.is-tucked .nav-button { transform: translateY(calc(-100% - 1.5rem)); opacity: 0; pointer-events: none; }
 .menu-icon { position: relative; width: 1rem; height: 1rem; display: inline-block; }
 .menu-dot {
   position: absolute; top: 50%; left: 50%;
@@ -471,7 +473,8 @@ html.is-loading [data-gradient-wave-text] { color: rgba(236, 232, 225, .18); }
   .case-row__body { grid-column: 2; }
 }
 @media (max-width: 767px) {
-  .case-title { font-size: 12vw; }
+  .case-title { font-size: 10.5vw; }
+  .case-hero { min-height: 70svh; justify-content: space-between; }
   .case-hero__meta { flex-direction: column; }
   .case-media, .case-intro { padding-bottom: 5rem; }
   .case-section, .case-stats { padding-bottom: 6rem; }
@@ -518,7 +521,9 @@ html.is-loading [data-gradient-wave-text] { color: rgba(236, 232, 225, .18); }
   .navbar { padding: .75rem; }
   .nav-button { min-height: 3.25rem; min-width: 3.25rem; padding: .75rem; }
   .display { letter-spacing: -.045em; }
-  .hero { gap: 30vh; }
+  /* hero fills the first screen; the title sits just above the menu button */
+  .hero { min-height: 100svh; justify-content: space-between; gap: 2rem; padding-bottom: 5.25rem; }
+  .hero-name { font-size: 13vw; }
   .topbar__links { display: none; }
   .btn { width: 100%; }
   .btn__label { text-align: left; }
@@ -531,7 +536,9 @@ html.is-loading [data-gradient-wave-text] { color: rgba(236, 232, 225, .18); }
   .service__num { display: none; }
   .service__tags { grid-column: auto; text-align: left; }
   .service__title { font-size: 10vw; }
-  .work { min-height: 62svh; }
+  /* a squarer stage keeps the lens near the card instead of a tall oval, and the card bigger */
+  .work { min-height: 0; height: 118vw; }
+  .work-intro { padding-bottom: 2rem; }
   .footer__card { height: auto; min-height: 85svh; }
   .footer__3d { inset: 6% 0 auto; height: 42%; }
   .footer__middle { margin-top: 42svh; }
