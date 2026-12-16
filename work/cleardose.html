@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClearDose: Medicine Label Reader — Muhammad Shayan</title>
+  <meta name="description" content="ClearDose reads a pharmacy label from a photo, speaks it in plain English with Gradium, then listens back to its own voice to check every dose was said right.">
+  <meta property="og:title" content="ClearDose: Medicine Label Reader — Muhammad Shayan">
+  <meta property="og:description" content="A medicine label reader that listens back to its own voice to check every dose.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mshayan.me/work/cleardose.html">
+  <link rel="canonical" href="https://mshayan.me/work/cleardose.html">
+  <meta property="og:image" content="https://mshayan.me/assets/projects/cleardose-poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=9">
+
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-loading');
+  </script>
+</head>
+<body>
+
+  <nav class="navbar" id="nav" aria-label="Main">
+    <button class="nav-button is-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-icon" aria-hidden="true">
+        <span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span><span class="menu-dot"></span>
+      </span>
+      <span>Menu</span>
+    </button>
+  </nav>
+
+  <div class="menu" id="menu" inert>
+    <ul class="menu-links" role="list">
+      <li><a href="../index.html" class="menu-link" data-link-stagger>Home</a></li>
+      <li><a href="../index.html#work" class="menu-link" data-link-stagger>Work</a></li>
+      <li><a href="../index.html#contact" class="menu-link" data-link-stagger>Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="page-wrapper">
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="case-hero padding-global" id="hero">
+      <header class="topbar" data-reveal-group>
+        <a href="../index.html" class="label topbar__name">Muhammad Shayan</a>
+        <nav class="topbar__links" aria-label="Sections">
+          <a href="../index.html#work" class="label" data-link-stagger>All work</a>
+          <a href="../index.html#contact" class="label" data-link-stagger>Contact</a>
+        </nav>
+      </header>
+
+      <div class="hero-bottom">
+        <div class="case-hero__meta" data-reveal-group>
+          <p class="label">Case study</p>
+          <p class="label">Voice AI / Hackathon 2026</p>
+        </div>
+        <div class="line"></div>
+        <h1 class="case-title display" aria-label="ClearDose, a medicine label reader">
+          <span class="hero-name__line" aria-hidden="true"><span class="hero-name__inner">ClearDose</span></span>
+          <span class="hero-name__line text-accent" aria-hidden="true"><span class="hero-name__inner">Label reader</span></span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- ============ DEMO VIDEO ============ -->
+    <section class="case-media padding-global" data-reveal-group>
+      <video controls playsinline preload="metadata" poster="../assets/projects/cleardose-poster.jpg">
+        <source src="../assets/projects/cleardose-demo.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <!-- ============ INTRO + FACTS ============ -->
+    <section class="case-intro padding-global">
+      <h2 class="about__statement display" data-gradient-wave-text>ClearDose reads a medicine label out loud in plain English, then listens to its own voice to check that every dose was said right.</h2>
+      <div class="line"></div>
+      <div class="about__body">
+        <p class="label about__label" data-reveal-group>Overview</p>
+        <div class="about__right">
+          <dl class="spec" data-reveal-group>
+            <div class="spec__row"><dt class="label">Type</dt><dd class="label">Voice app, web app and notebook</dd></div>
+            <div class="spec__row"><dt class="label">Year</dt><dd class="label">2026, Gradium voice challenge</dd></div>
+            <div class="spec__row"><dt class="label">For</dt><dd class="label">Older patients, people with low vision or literacy, and their carers</dd></div>
+            <div class="spec__row"><dt class="label">Voice</dt><dd class="label">Gradium streaming speech / speech-to-text / voice design</dd></div>
+            <div class="spec__row"><dt class="label">Stack</dt><dd class="label">Python / FastAPI / RapidOCR / RxNorm</dd></div>
+            <div class="spec__row"><dt class="label">Code</dt><dd class="label"><a href="https://github.com/shayanizer8/ClearDose" target="_blank" rel="noopener">GitHub</a></dd></div>
+            <!-- EDIT: add the live link once it's up:
+            <div class="spec__row"><dt class="label">Live</dt><dd class="label"><a href="https://..." target="_blank" rel="noopener">Try it</a></dd></div> -->
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="case-stats padding-global" data-reveal-group>
+      <div class="case-stat"><p class="case-stat__num display">397</p><p class="label">Of 400 unseen test photos read fully right</p></div>
+      <div class="case-stat"><p class="case-stat__num display">9/10</p><p class="label">Real bottles read fully right from phone photos</p></div>
+      <div class="case-stat"><p class="case-stat__num display">200</p><p class="label">Real prescriptions turned into test labels</p></div>
+      <div class="case-stat"><p class="case-stat__num display">4</p><p class="label">Photo conditions: clean, blurred, dim, curved</p></div>
+    </section>
+
+    <!-- ============ THE IDEA ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">01</p><p class="label">The idea</p></div>
+      <div class="line"></div>
+      <div class="about__body">
+        <span class="about__label" aria-hidden="true"></span>
+        <p class="case-copy" data-reveal-group>A pharmacy label says "1 CAP PO TID X 14 DAYS". Many people can't read that, and a screen reader just reads the letters. ClearDose takes a photo of the label and says it the way a pharmacist would: "one capsule by mouth three times a day for fourteen days". A voice that gets a dose wrong is dangerous, so it checks its own audio before the patient relies on it.</p>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">02</p><p class="label">How it works</p></div>
+      <div class="pipeline" data-reveal-group data-stagger="60">
+        <div class="pipeline__step"><span class="label">Photo</span><span class="label">RapidOCR</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Drug check</span><span class="label">RxNorm</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Plain English</span><span class="label">Rule-based script</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label">Speech</span><span class="label">Gradium TTS</span></div>
+        <span class="pipeline__arrow label" aria-hidden="true">→</span>
+        <div class="pipeline__step"><span class="label text-accent">Listen back</span><span class="label">Gradium STT</span></div>
+      </div>
+      <div class="about__body">
+        <span class="about__label" aria-hidden="true"></span>
+        <p class="case-copy" data-reveal-group>OCR reads the photo, and the drug line is checked against RxNorm, the US national drug database. Each line is sorted into a field and rewritten in plain English, with every number written out so the voice can't slip on digits. One designed "pharmacist" voice speaks it, and a pronunciation dictionary handles hard drug names. Several bottles can be joined into one spoken day plan, grouped by time of day.</p>
+      </div>
+    </section>
+
+    <!-- ============ ENGINEERING ============ -->
+    <section class="case-section padding-global">
+      <div class="case-section__head" data-reveal-group><p class="label">03</p><p class="label">Hard parts</p></div>
+      <ol class="case-rows" role="list">
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">A</p>
+          <h3 class="case-row__title display">Checking what was said</h3>
+          <p class="case-row__body">Every safety fact (drug, dose, how often, how long, dates) is checked against a speech-to-text transcript of the audio. Numbers must match exactly, and rare drug names are matched by sound. A missing fact is spoken again, and if it is still missing it is logged with session IDs so the problem can be repeated.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">B</p>
+          <h3 class="case-row__title display">Labels that wrap</h3>
+          <p class="case-row__body">On a narrow bottle no single photo shows the whole label. ClearDose says exactly which part is missing instead of guessing, and joins two to four photos taken while turning the bottle. Joined, 9 of 10 real bottles were read fully right; the tenth had its drug name in no photo, and ClearDose said so.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">C</p>
+          <h3 class="case-row__title display">An honest score</h3>
+          <p class="case-row__body">No public dataset of label photos exists, so test labels were built from real hospital prescriptions (MIMIC-IV demo) and rendered clean, blurred, dim and curved. One set was used for tuning; a second set of 100 different prescriptions was scored once and never tuned on: 397 of 400 photos fully right.</p>
+        </li>
+        <li class="case-row" data-reveal-group>
+          <p class="label case-row__num">D</p>
+          <h3 class="case-row__title display">OCR that lies</h3>
+          <p class="case-row__body">The OCR model runs English words together and reads zero as the letter O. One held-out miss read "O.5MG" as 5 mg, ten times the dose. The cleanup and the strength check now share one reading of each number, and lines the OCR was unsure about are flagged for the patient to check.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ NEXT ============ -->
+    <section class="case-next padding-global">
+      <div class="line"></div>
+      <p class="label" data-reveal-group>Next project</p>
+      <a href="trainome.html" class="case-next__link display">Trainome</a>
+      <div class="case-next__foot label">
+        <span>© <span data-year>2026</span> Muhammad Shayan</span>
+        <a href="https://github.com/shayanizer8/ClearDose" target="_blank" rel="noopener" data-link-stagger>View code</a>
+      </div>
+    </section>
+
+  </main>
+  </div>
+
+  <div class="cursor" aria-hidden="true">
+    <canvas class="cursor__canvas" data-cursor-canvas></canvas>
+    <div class="cursor__dot" data-cursor-dot></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script type="module" src="../js/main.js?v=9"></script>
+</body>
+</html>
