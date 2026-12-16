@@ -521,8 +521,8 @@ html.is-loading [data-gradient-wave-text] { color: rgba(236, 232, 225, .18); }
   .navbar { padding: .75rem; }
   .nav-button { min-height: 3.25rem; min-width: 3.25rem; padding: .75rem; }
   .display { letter-spacing: -.045em; }
-  /* hero fills the first screen; the title sits just above the menu button */
-  .hero { min-height: 100svh; justify-content: space-between; gap: 2rem; padding-bottom: 5.25rem; }
+  /* hero takes most of the first screen, so the About statement shows below the title instead of an empty gap */
+  .hero { min-height: 62svh; justify-content: space-between; gap: 2rem; padding-bottom: 0; }
   .hero-name { font-size: 13vw; }
   .topbar__links { display: none; }
   .btn { width: 100%; }
